@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias Políticas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1></h1>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="carregarNoticias('geral')"></a></li>
+                <li><a href="#" onclick="carregarNoticias('politica')"></a></li>
+                <li><a href="#" onclick="carregarNoticias('brasil')"></a></li>
+                <li><a href="#" onclick="carregarNoticias('tecnologia')"></a></li>
+                <li><a href="#" onclick="carregarNoticias('conflitos')"></a></li>
+            </ul>
+        </nav>
+        <div class="seletor-idioma">
+            <button onclick="mudarIdioma('pt')">PT</button>
+            <button onclick="mudarIdioma('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="search-container">
+            <input type="text" id="barra-pesquisa" placeholder="Pesquisar por título, conteúdo ou tags...">
+            <button onclick="pesquisarNoticias()">Pesquisar</button>
+        </div>
+        <h2></h2>
+        <div id="container-noticias">
+        </div>
+        <div id="paginacao" style="text-align: center; margin-top: 20px;">
+            <button id="btn-anterior" onclick="mudarPagina(-1)" style="padding: 10px 20px;"></button>
+            <button id="btn-proximo" onclick="mudarPagina(1)" style="padding: 10px 20px;"></button>
+        </div>
+    </main>
+
+    <footer>
+        <p></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

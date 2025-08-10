@@ -1,0 +1,29 @@
+[
+  {
+    "id": 2,
+    "titulo": "Chinese icebreaker near the USA",
+    "imagem": "imagens/quebragelo.jpg",
+    "conteudo": "U.S. Armed Forces and the Coast Guard are monitoring the simultaneous appearance of five Chinese icebreakers in the Arctic region, near Alaska. This unprecedented presence represents two and a half times the number of icebreakers currently capable of operating throughout the Arctic region for the U.S. Coast Guard. Another is scheduled to be commissioned on Sunday, and plans are underway to build dozens more.\n\nThe Chinese icebreakers, which include various types of research-focused ships, are being monitored by the North American Aerospace Defense Command (NORAD) and the U.S. Northern Command (NORTHCOM), a NORTHCOM spokesperson told The War Zone late Thursday. The presence of so many Chinese icebreaker ships near Alaska was first reported by the maritime news site G Captain.\n\n“While the vessels are operating in international waters and are not considered a threat to National Defense, their numbers represent an increase from previous years,” the spokesperson said. “NORAD and USNORTHCOM will continue to monitor the vessels' progress as they operate in the region.”\n\nNORAD is responsible for identifying and alerting maritime routes of interest and works closely with Canada and inter-agency partners to do so.\n\nThe Coast Guard “detected and responded to two Chinese research vessels operating in the U.S. Arctic and is currently monitoring a total of five similar vessels in or near the U.S. Arctic,” the service announced Friday afternoon.\n\n“On August 5, a C-130J Hercules fixed-wing aircraft from Air Station Kodiak responded to the Chinese research vessels Ji Di and Zhong Shan Da Xue Ji Di. Both ships were transiting northeast in the Bering Sea,” the Coast Guard explained. “On August 6, the crew of the U.S. Coast Guard Cutter Waesche (WMSL 751) responded again to the Zhong Shan Da Xue Ji Di as it transited north in the Chukchi Sea, above the Arctic Circle, after passing through the Bering Strait.”\n\nThe C-130 and USCGC Waesche “were patrolling as part of Operation Frontier Sentinel, an operation that responds to adversaries operating in and around U.S. Alaskan and Arctic waters. The U.S. Coast Guard's responses are intended to counter malign activities, defend sovereign interests, and promote maritime conduct consistent with international law and norms.”\n",
+    "categoria": "politica",
+    "tags": [
+      "eua",
+      "us",
+      "china",
+      "icebreaker",
+      "chinese"
+    ],
+    "data": "10/08/2025"
+  },
+  {
+    "id": 1,
+    "titulo": "Bloodiest conflict",
+    "imagem": "imagens/unnamed.png",
+    "conteudo": "The war in Ukraine, triggered by the Russian invasion in February 2022, represents one of the most significant and destructive conflicts in Europe since World War II. The latent tensions between the two countries, with complex historical roots and Russia's annexation of Crimea in 2014 as a harbinger, culminated in a military escalation of alarming proportions.\n \nRussia justified the invasion with claims of protecting Russian minorities and demilitarizing Ukraine, accusations vehemently denied by Kyiv and the international community. The attack triggered a wave of global condemnation and the imposition of severe economic sanctions on Russia by various countries.\n \nThe conflict has been marked by intense ground combat, airstrikes, and bombings that have caused the devastation of Ukrainian cities, the death of thousands of civilians and military personnel, and the forced displacement of millions of Ukrainians who sought refuge in neighboring countries and within Ukraine itself.\n \nThe resilience of the Ukrainian army and people, supported militarily and financially by various countries, has surprised many analysts. The war drags on, with far-reaching humanitarian, economic, and geopolitical consequences.\n \nPeace negotiations have been intermittent and have so far failed to achieve a lasting ceasefire. The international community remains divided on the best way to resolve the conflict, with some countries prioritizing support for Ukraine and others seeking to maintain channels of dialogue with Russia.\n \nThe war in Ukraine has exposed deep divisions on the global stage, reignited debates about European security and the future of the international order, and raised concerns about the potential escalation of the conflict and its implications for global peace and stability.\n\n",
+    "categoria": "conflitos",
+    "tags": [
+      "russia",
+      "ukraine"
+    ],
+    "data": "10/08/2025"
+  }
+]
